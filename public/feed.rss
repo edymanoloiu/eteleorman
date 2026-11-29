@@ -9,9 +9,19 @@
             <link>https://eteleorman.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 29 Nov 2026 08:49:11 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 14:52:47 GMT</lastBuildDate>
         <atom:link href="https://eteleorman.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Frig accentuat în județul Teleorman: noua avertizare ANM expiră miercuri la ora 10:00]]></title>
+            <description><![CDATA[ANM a inclus județul Teleorman în atenționarea din 29 noiembrie–2 decembrie. Minimele regionale sunt estimate la −18…−10 °C, iar gerul se extinde în nopțile următoare.]]></description>
+            <link>https://eteleorman.ro/post/cod-galben-ger-eteleorman-29-noiembrie-2-decembrie-2026</link>
+            <guid isPermaLink="true">https://eteleorman.ro/post/cod-galben-ger-eteleorman-29-noiembrie-2-decembrie-2026</guid>
+            <category><![CDATA[Știri locale]]></category>
+            <category><![CDATA[road]]></category>
+            <pubDate>Sat, 28 Nov 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/cod-galben-ger-eteleorman-29-noiembrie-2-decembrie-2026.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Horoscopul zilei: ce îți rezervă astrele azi, în funcție de zodie – 29 noiembrie 2026]]></title>
             <description><![CDATA[Horoscop zilnic – 29 noiembrie 2026 Berbec General: Azi este o zi favorabilă pentru clarificări: prioritățile dvs. devin mai limpede după o discuție directă. Evitați deciziile impulsive; analiza atentă a contextului profesional aduce rezultate mai sigure. Dragoste: În relații, sinceritatea funcționează mai bine decât gesturile spectaculoase. Pentru cei singuri, o conversație punctuală poate deschide o]]></description>
@@ -193,16 +203,6 @@
             <category><![CDATA[Azi in Alexandria]]></category>
             <category><![CDATA[Horoscop]]></category>
             <pubDate>Tue, 24 Nov 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Ce spun astrele azi? Horoscopul zilei pentru toate zodiile – 24 noiembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 24 noiembrie 2026 Berbec General: Ziua aduce oportunitatea de a clarifica priorități profesionale; începeți cu sarcini concrete și verificați cerințele înainte de a lua inițiative majore. Observație: această descriere este generală și nu înlocuiește consultanța specializată. Dragoste: Comunicarea directă poate lămuri neînțelegeri mai vechi; evitați reproșurile generalizate și concentrați-vă pe exemple punctualizate.]]></description>
-            <link>https://eteleorman.ro/post/ce-spun-astrele-azi-horoscopul-zilei-pentru-toate-zodiile-24-noiembrie-2026</link>
-            <guid isPermaLink="true">https://eteleorman.ro/post/ce-spun-astrele-azi-horoscopul-zilei-pentru-toate-zodiile-24-noiembrie-2026</guid>
-            <category><![CDATA[Azi in Alexandria]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Mon, 23 Nov 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
         </item>
     </channel>
