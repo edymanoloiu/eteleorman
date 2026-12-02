@@ -9,7 +9,7 @@
             <link>https://eteleorman.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 02 Dec 2026 08:12:27 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 02 Dec 2026 11:46:05 GMT</lastBuildDate>
         <atom:link href="https://eteleorman.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
         <item>
@@ -52,6 +52,17 @@
             <category><![CDATA[Cod galben]]></category>
             <pubDate>Tue, 01 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/cod-galben-frig-teleorman-3-decembrie-2026-2.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[DC 38 Plosca–Urlui: circulația a fost reluată la 20:30 după deszăpezire]]></title>
+            <description><![CDATA[Drumul comunal fusese închis între 10:30 și 20:30 pe 29 noiembrie, când viscolul troienea repetat carosabilul.]]></description>
+            <link>https://eteleorman.ro/post/dc38-plosca-urlui-circulatie-reluata-29-noiembrie-2026</link>
+            <guid isPermaLink="true">https://eteleorman.ro/post/dc38-plosca-urlui-circulatie-reluata-29-noiembrie-2026</guid>
+            <category><![CDATA[Teleorman]]></category>
+            <category><![CDATA[Plosca]]></category>
+            <category><![CDATA[Trafic]]></category>
+            <pubDate>Tue, 01 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/dc38-plosca-urlui-circulatie-reluata-29-noiembrie-2026.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Evenimente culturale semnificative în Alexandria - 2 decembrie 2026]]></title>
@@ -196,16 +207,6 @@
             <category><![CDATA[Azi in Alexandria]]></category>
             <pubDate>Thu, 26 Nov 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/15/Prefectura_Teleorman.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Ce spun astrele azi? Horoscopul zilei pentru toate zodiile – 26 noiembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 26 noiembrie 2026 Berbec General: Ziua aduce clarificări punctuale în activitățile curente; este probabil să identifici pași concreți pentru un proiect amânat. Observă diferența între ce poți controla și ce rămâne imprevizibil; evaluarea realistă te va ajuta. Evită deciziile impulsive și verifică faptele înainte de a te angaja într-o colaborare. Dragoste: Comunicarea]]></description>
-            <link>https://eteleorman.ro/post/ce-spun-astrele-azi-horoscopul-zilei-pentru-toate-zodiile-26-noiembrie-2026</link>
-            <guid isPermaLink="true">https://eteleorman.ro/post/ce-spun-astrele-azi-horoscopul-zilei-pentru-toate-zodiile-26-noiembrie-2026</guid>
-            <category><![CDATA[Azi in Alexandria]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Wed, 25 Nov 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
