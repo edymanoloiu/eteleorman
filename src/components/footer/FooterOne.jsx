@@ -56,6 +56,9 @@ const FooterOne = () => {
 							</li>
 						))}
 						<li>
+							<a href={"https://advertoriale247.ro/advertoriale?site=eteleorman.ro&utm_source=eteleorman.ro&utm_medium=owned_footer&utm_campaign=local_publication"} rel="sponsored">Publicitate pe eteleorman.ro prin Advertoriale247</a>
+						</li>
+						<li>
 							<Link href="/reteaua-weboratory">Rețeaua Weboratory</Link>
 						</li>
 						<li>
