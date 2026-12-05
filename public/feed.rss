@@ -9,7 +9,7 @@
             <link>https://eteleorman.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 07:05:06 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 08:57:07 GMT</lastBuildDate>
         <atom:link href="https://eteleorman.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
         <item>
@@ -20,6 +20,16 @@
             <category><![CDATA[Evenimente si cultura]]></category>
             <pubDate>Fri, 04 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://cdn.britannica.com/51/152151-050-D8DA391F/St-Haralambos-Cathedral-Turnu-Magurele-Romania.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Cinci incendii, în bilanțul de 24 de ore al ISU Teleorman]]></title>
+            <description><![CDATA[Pompierii au avut 25 de misiuni, majoritatea medicale. O intervenție a permis accesul salvatorilor la o persoană cu probleme de sănătate.]]></description>
+            <link>https://eteleorman.ro/post/bilant-isu-teleorman-cinci-incendii-25-misiuni-2026</link>
+            <guid isPermaLink="true">https://eteleorman.ro/post/bilant-isu-teleorman-cinci-incendii-25-misiuni-2026</guid>
+            <category><![CDATA[Teleorman]]></category>
+            <category><![CDATA[ISU]]></category>
+            <pubDate>Fri, 04 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/bilant-isu-teleorman-cinci-incendii-25-misiuni-2026.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Patru incendii și 21 de misiuni medicale în bilanțul pompierilor din Teleorman]]></title>
@@ -193,15 +203,6 @@
             <category><![CDATA[Evenimente si cultura]]></category>
             <pubDate>Tue, 01 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://cdn.britannica.com/51/152151-050-D8DA391F/St-Haralambos-Cathedral-Turnu-Magurele-Romania.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimentele semnificative din județul Teleorman - 2 decembrie 2026]]></title>
-            <description><![CDATA[Pe 2 decembrie 2026, județul Teleorman a fost marcat de un pelerinaj important la Mănăstirea Pantocrator, măsuri de siguranță în contextul vremii severe și activități administrative în curs. Iată un rezumat al celor mai relevante informații.]]></description>
-            <link>https://eteleorman.ro/post/evenimentele-semnificative-din-judetul-teleorman-2-decembrie-2026</link>
-            <guid isPermaLink="true">https://eteleorman.ro/post/evenimentele-semnificative-din-judetul-teleorman-2-decembrie-2026</guid>
-            <category><![CDATA[Azi in Alexandria]]></category>
-            <pubDate>Tue, 01 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/15/Prefectura_Teleorman.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
