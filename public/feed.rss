@@ -9,7 +9,7 @@
             <link>https://eteleorman.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 05 Dec 2026 08:57:07 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 05 Dec 2026 14:56:07 GMT</lastBuildDate>
         <atom:link href="https://eteleorman.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
         <item>
@@ -46,6 +46,15 @@
             <description><![CDATA[Pe 5 decembrie 2026, Teleormanul a fost marcat de importante evenimente, de la intervenții civice la numiri administrative și măsuri sociale. Află detalii despre situația infrastructurii și activitățile educaționale din județ.]]></description>
             <link>https://eteleorman.ro/post/evenimentele-relevante-din-teleorman-pe-5-decembrie-2026</link>
             <guid isPermaLink="true">https://eteleorman.ro/post/evenimentele-relevante-din-teleorman-pe-5-decembrie-2026</guid>
+            <category><![CDATA[Azi in Alexandria]]></category>
+            <pubDate>Fri, 04 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/15/Prefectura_Teleorman.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Evenimentele semnificative din Teleorman pe 5 decembrie 2026]]></title>
+            <description><![CDATA[În județul Teleorman, ziua de 5 decembrie 2026 a fost marcată de un incendiu în Roșiorii de Vede, reacții politice și activități culturale în Alexandria. Iată un rezumat al principalelor evenimente din zonă.]]></description>
+            <link>https://eteleorman.ro/post/evenimentele-semnificative-din-teleorman-pe-5-decembrie-2026</link>
+            <guid isPermaLink="true">https://eteleorman.ro/post/evenimentele-semnificative-din-teleorman-pe-5-decembrie-2026</guid>
             <category><![CDATA[Azi in Alexandria]]></category>
             <pubDate>Fri, 04 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/15/Prefectura_Teleorman.jpg" length="0" type="image/jpeg"/>
@@ -194,15 +203,6 @@
             <category><![CDATA[Trafic]]></category>
             <pubDate>Tue, 01 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="/images/posts/dc38-plosca-urlui-circulatie-reluata-29-noiembrie-2026.webp" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimente culturale semnificative în Alexandria - 2 decembrie 2026]]></title>
-            <description><![CDATA[Pe 2 decembrie 2026, Alexandria va găzdui o serie de evenimente culturale importante, incluzând activități dedicate tradițiilor de iarnă, dezbateri literare și expoziții de patrimoniu. Aceste inițiative subliniază angajamentul comunității pentru promovarea culturii locale.]]></description>
-            <link>https://eteleorman.ro/post/evenimente-culturale-semnificative-in-alexandria-2-decembrie-2026</link>
-            <guid isPermaLink="true">https://eteleorman.ro/post/evenimente-culturale-semnificative-in-alexandria-2-decembrie-2026</guid>
-            <category><![CDATA[Evenimente si cultura]]></category>
-            <pubDate>Tue, 01 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://cdn.britannica.com/51/152151-050-D8DA391F/St-Haralambos-Cathedral-Turnu-Magurele-Romania.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
