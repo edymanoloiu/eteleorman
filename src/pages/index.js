@@ -20,7 +20,7 @@ const isHomepageNews = (post) => {
   if (["Horoscop", "Ce s-a întâmplat ieri", "Evenimentele zilei"].includes(post?.cate) || ["horoscop", "ce-s-a-intamplat-ieri", "evenimentele-zilei"].includes(post?.categorySlug)) return false;
   return !/^(?:horoscop(?:ul)?|astrele-azi-horoscop(?:ul)?|ce-spun-astrele-azi-horoscop(?:ul)?|ce-s-a-intamplat-ieri|rezumatul-evenimentelor-din|cele-mai-importante-evenimente-culturale-din|evenimentele-(?:zilei|din|de-pe|relevante|semnificative|notabile|culturale)|evenimente-culturale-de-marca|agenda-culturala|cultura-in-.+-evenimentele-cheie|evenimente-si-(?:noutati-locale|informatii-utile)|activitati-si-evenimente-din)(?:-|$)/.test(slug);
 };
-const getAllPosts = (...args) => readGetAllPosts(...args).filter(isHomepageNews);
+const getAllPosts = async (...args) => (await readGetAllPosts(...args)).filter(isHomepageNews);
 
 const HomeOne = ({ allPosts, sitemaps }) => {
 	const uniquePosts = dedupePostsBySlug(allPosts);
