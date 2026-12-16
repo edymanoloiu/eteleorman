@@ -1,4 +1,4 @@
-import { getAllPosts } from "../../lib/api";
+import { getAllPosts as readGetAllPosts } from "../../lib/api";
 import { fetchPartnerSitemaps } from "../../lib/partnerRssFeeds";
 import { isRecomandarePost, dedupePostsBySlug } from "../../lib/recomandarePosts";
 import { buildLocalPostsWithPromos, sortPostsByDate } from "../../lib/homepagePosts";
@@ -8,6 +8,13 @@ import HeaderOne from "../components/header/HeaderOne";
 import WeboratoryNewsHub from "../components/weboratory/WeboratoryNewsHub";
 import publication from "../data/publication";
 import site from "../data/weboratorySite";
+
+// Keep recurring daily filler out of the homepage without removing article URLs.
+const isHomepageNews = (post) => {
+  const slug = String(post?.slug || "").toLowerCase();
+  return !/^(?:horoscop|astrele-azi-horoscop|ce-spun-astrele-azi-horoscop|ce-s-a-intamplat-ieri|cele-mai-importante-evenimente-culturale-din|evenimentele-zilei|activitati-si-evenimente-din)(?:-|$)/.test(slug);
+};
+const getAllPosts = (...args) => readGetAllPosts(...args).filter(isHomepageNews);
 
 const HomeOne = ({ allPosts, sitemaps }) => {
 	const uniquePosts = dedupePostsBySlug(allPosts);
@@ -29,6 +36,11 @@ const HomeOne = ({ allPosts, sitemaps }) => {
 				twitterDescription={publication.seo.twitter.description}
 			/>
 			<HeaderOne />
+			<section className="container" aria-label="Rubrici zilnice" style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", paddingTop: "1rem", paddingBottom: "1rem" }}>
+				<a href="/categorie/horoscop" style={{ display: "inline-block", padding: "0.55rem 0.9rem", border: "1px solid #d5d9de", borderRadius: "999px", background: "#f8f9fa", color: "#26313d", fontWeight: 600, fontSize: "0.9rem" }}>Horoscop</a>
+				<a href="/categorie/ce-s-a-intamplat-ieri" style={{ display: "inline-block", padding: "0.55rem 0.9rem", border: "1px solid #d5d9de", borderRadius: "999px", background: "#f8f9fa", color: "#26313d", fontWeight: 600, fontSize: "0.9rem" }}>Ce s-a întâmplat ieri</a>
+				<a href="/categorie/evenimentele-zilei" style={{ display: "inline-block", padding: "0.55rem 0.9rem", border: "1px solid #d5d9de", borderRadius: "999px", background: "#f8f9fa", color: "#26313d", fontWeight: 600, fontSize: "0.9rem" }}>Evenimentele zilei</a>
+			</section>
 			<WeboratoryNewsHub
 				localPosts={localPosts}
 				culturePosts={culturePosts}
