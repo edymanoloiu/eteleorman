@@ -9,9 +9,27 @@
             <link>https://eteleorman.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Wed, 16 Dec 2026 11:26:27 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 16 Dec 2026 20:07:38 GMT</lastBuildDate>
         <atom:link href="https://eteleorman.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Accident mortal în Teleorman pe 16 decembrie 2026]]></title>
+            <description><![CDATA[Pe 16 decembrie 2026, județul Teleorman a fost scena unui accident rutier tragic, soldat cu o persoană decedată și cinci răniți. Detalii despre evenimentele din ziua respectivă, inclusiv situația economică și educațională, sunt disponibile în articol.]]></description>
+            <link>https://eteleorman.ro/post/accident-mortal-in-teleorman-pe-16-decembrie-2026</link>
+            <guid isPermaLink="true">https://eteleorman.ro/post/accident-mortal-in-teleorman-pe-16-decembrie-2026</guid>
+            <category><![CDATA[Azi in Alexandria]]></category>
+            <pubDate>Tue, 15 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/15/Prefectura_Teleorman.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Canalizare propusă la Uda-Clocociov: 250 de racorduri și patru stații de pompare]]></title>
+            <description><![CDATA[Consiliul local a aprobat studiul de fezabilitate, cu un cost estimat de 12,66 milioane lei, inclusiv TVA.]]></description>
+            <link>https://eteleorman.ro/post/canalizare-uda-clocociov-indicatori-aprobati-2026</link>
+            <guid isPermaLink="true">https://eteleorman.ro/post/canalizare-uda-clocociov-indicatori-aprobati-2026</guid>
+            <category><![CDATA[Știri locale]]></category>
+            <pubDate>Tue, 15 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/canalizare-uda-clocociov-indicatori-aprobati-2026.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Evenimentele zilei de 16 decembrie 2026 în Teleorman]]></title>
             <description><![CDATA[Pe 16 decembrie 2026, județul Teleorman a fost martorul unor evenimente notabile, inclusiv incidente de criminalitate, oportunități pe piața muncii și activități culturale importante. Iată un rezumat al principalelor știri din regiune.]]></description>
@@ -173,24 +191,6 @@
             <guid isPermaLink="true">https://eteleorman.ro/post/evenimentele-din-10-decembrie-2026-in-teleorman-intre-tragedie-si-progrese</guid>
             <category><![CDATA[Azi in Alexandria]]></category>
             <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/15/Prefectura_Teleorman.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimentele zilei de 9 decembrie 2026 în Teleorman]]></title>
-            <description><![CDATA[Pe 9 decembrie 2026, județul Teleorman a fost martorul unor evenimente semnificative, de la intervenții ale ISU și dispute politice, până la inițiative de digitalizare și activități educaționale. Iată un rezumat al celor mai importante noutăți din regiune.]]></description>
-            <link>https://eteleorman.ro/post/evenimentele-zilei-de-9-decembrie-2026-in-teleorman</link>
-            <guid isPermaLink="true">https://eteleorman.ro/post/evenimentele-zilei-de-9-decembrie-2026-in-teleorman</guid>
-            <category><![CDATA[Azi in Alexandria]]></category>
-            <pubDate>Tue, 08 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/15/Prefectura_Teleorman.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimentele din județul Teleorman - 8 decembrie 2026]]></title>
-            <description><![CDATA[Pe 8 decembrie 2026, județul Teleorman a fost marcat de intervenții ISU, declarații politice importante și inițiative culturale în Alexandria și Roșiorii de Vede. Iată un rezumat al celor mai relevante evenimente.]]></description>
-            <link>https://eteleorman.ro/post/evenimentele-din-judetul-teleorman-8-decembrie-2026</link>
-            <guid isPermaLink="true">https://eteleorman.ro/post/evenimentele-din-judetul-teleorman-8-decembrie-2026</guid>
-            <category><![CDATA[Azi in Alexandria]]></category>
-            <pubDate>Mon, 07 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/15/Prefectura_Teleorman.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
