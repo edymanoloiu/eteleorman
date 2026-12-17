@@ -34,4 +34,4 @@ Plata restanțelor poate permite continuarea contractelor de lucrări, dar nu st
 
 ## Surse
 
-Surse locale
+- [Relatarea locală și informațiile atribuite instituției](https://ziarulteleormanul.ro/facturile-restante-pentru-lucrari-finantate-prin-pni-anghel-saligny-achitate-ce-primarii-din-teleorman-au-primit-bani/)
