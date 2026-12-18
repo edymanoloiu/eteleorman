@@ -9,9 +9,20 @@
             <link>https://eteleorman.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 11:50:48 GMT</lastBuildDate>
+        <lastBuildDate>Thu, 17 Dec 2026 22:46:29 GMT</lastBuildDate>
         <atom:link href="https://eteleorman.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Comune din Teleorman, incluse în plata restanțelor pentru lucrările Anghel Saligny]]></title>
+            <description><![CDATA[Ministerul Dezvoltării a anunțat achitarea facturilor restante la nivel național. O relatare locală enumeră 14 comune din Teleorman, fără a indica sumele virate fiecăreia.]]></description>
+            <link>https://eteleorman.ro/post/comune-teleorman-facturi-saligny-achitate-2026</link>
+            <guid isPermaLink="true">https://eteleorman.ro/post/comune-teleorman-facturi-saligny-achitate-2026</guid>
+            <category><![CDATA[Teleorman]]></category>
+            <category><![CDATA[finanțări]]></category>
+            <category><![CDATA[infrastructură]]></category>
+            <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/comune-teleorman-facturi-saligny-achitate-2026.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Evenimente cheie în Teleorman pe 17 decembrie 2026]]></title>
             <description><![CDATA[Pe 17 decembrie 2026, județul Teleorman a fost scena unor evenimente notabile, inclusiv un accident rutier grav și acțiuni judiciare. Detalii despre inițiativele economice și sociale care afectează comunitatea locală.]]></description>
@@ -183,15 +194,6 @@
             <category><![CDATA[Horoscop]]></category>
             <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimente culturale de top în Alexandria - 10 decembrie 2026]]></title>
-            <description><![CDATA[Pe 10 decembrie 2026, Alexandria va găzdui o serie de evenimente culturale captivante, de la spectacole de teatru și stand-up comedy la concerte de colinde și expoziții de artizanat. Iată ce ne așteaptă în această zi specială.]]></description>
-            <link>https://eteleorman.ro/post/evenimente-culturale-de-top-in-alexandria-10-decembrie-2026</link>
-            <guid isPermaLink="true">https://eteleorman.ro/post/evenimente-culturale-de-top-in-alexandria-10-decembrie-2026</guid>
-            <category><![CDATA[Evenimente si cultura]]></category>
-            <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://cdn.britannica.com/51/152151-050-D8DA391F/St-Haralambos-Cathedral-Turnu-Magurele-Romania.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
