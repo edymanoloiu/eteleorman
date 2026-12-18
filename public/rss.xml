@@ -9,9 +9,29 @@
             <link>https://eteleorman.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Thu, 17 Dec 2026 22:46:29 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 18 Dec 2026 10:44:48 GMT</lastBuildDate>
         <atom:link href="https://eteleorman.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Evenimente culturale de neratat în Alexandria pe 18 decembrie 2026]]></title>
+            <description><![CDATA[Pe 18 decembrie 2026, Alexandria va fi gazda unor evenimente culturale variate, de la concerte la expoziții, oferind comunității locale ocazia de a se implica și de a se bucura de diversitatea artistică.]]></description>
+            <link>https://eteleorman.ro/post/evenimente-culturale-de-neratat-in-alexandria-pe-18-decembrie-2026</link>
+            <guid isPermaLink="true">https://eteleorman.ro/post/evenimente-culturale-de-neratat-in-alexandria-pe-18-decembrie-2026</guid>
+            <category><![CDATA[Evenimente si cultura]]></category>
+            <pubDate>Thu, 17 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="https://cdn.britannica.com/51/152151-050-D8DA391F/St-Haralambos-Cathedral-Turnu-Magurele-Romania.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Incident într-un spațiu comercial din Trivalea-Moșteni: două persoane ar fi fost agresate]]></title>
+            <description><![CDATA[Polițiștii au reținut doi bărbați și au emis ordine provizorii de protecție. Cercetările sunt supravegheate de Parchetul Videle.]]></description>
+            <link>https://eteleorman.ro/post/trivalea-mosteni-incident-spatiu-comercial-doi-barbati-retinuti-2026</link>
+            <guid isPermaLink="true">https://eteleorman.ro/post/trivalea-mosteni-incident-spatiu-comercial-doi-barbati-retinuti-2026</guid>
+            <category><![CDATA[Trivalea-Moșteni]]></category>
+            <category><![CDATA[Ancheta penală]]></category>
+            <category><![CDATA[Protecție]]></category>
+            <pubDate>Thu, 17 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/trivalea-mosteni-incident-spatiu-comercial-doi-barbati-retinuti-2026.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Comune din Teleorman, incluse în plata restanțelor pentru lucrările Anghel Saligny]]></title>
             <description><![CDATA[Ministerul Dezvoltării a anunțat achitarea facturilor restante la nivel național. O relatare locală enumeră 14 comune din Teleorman, fără a indica sumele virate fiecăreia.]]></description>
@@ -40,15 +60,6 @@
             <category><![CDATA[Evenimente si cultura]]></category>
             <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://cdn.britannica.com/51/152151-050-D8DA391F/St-Haralambos-Cathedral-Turnu-Magurele-Romania.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Proprietarii din sectorul 5 Moșteni pot verifica noul cadastru timp de 60 de zile]]></title>
-            <description><![CDATA[Afișarea începe pe 24 decembrie la primărie și pe pnccf.site; cererile de rectificare cer acte justificative.]]></description>
-            <link>https://eteleorman.ro/post/sector-cadastral-5-mosteni-documente-consultare</link>
-            <guid isPermaLink="true">https://eteleorman.ro/post/sector-cadastral-5-mosteni-documente-consultare</guid>
-            <category><![CDATA[Știri locale]]></category>
-            <pubDate>Wed, 16 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/sector-cadastral-5-mosteni-documente-consultare.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Accident mortal în Teleorman pe 16 decembrie 2026]]></title>
@@ -184,16 +195,6 @@
             <category><![CDATA[Azi in Alexandria]]></category>
             <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/15/Prefectura_Teleorman.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Astrele azi: horoscop zilnic complet pentru toate zodiile – 10 decembrie 2026]]></title>
-            <description><![CDATA[Horoscop zilnic – 10 decembrie 2026 Subiectul zilei: textul de mai jos oferă observații generale și estimări pentru fiecare zodie; nu reprezintă sfaturi profesionale personalizate, ci recomandări generale bazate pe tendințe comportamentale observate. Berbec General: Astăzi concentrarea se poate diminua după-amiaza; planificați întâlnirile importante dimineața când răspunsurile vin mai prompt. Observație: aceasta este o estimare]]></description>
-            <link>https://eteleorman.ro/post/astrele-azi-horoscop-zilnic-complet-pentru-toate-zodiile-10-decembrie-2026</link>
-            <guid isPermaLink="true">https://eteleorman.ro/post/astrele-azi-horoscop-zilnic-complet-pentru-toate-zodiile-10-decembrie-2026</guid>
-            <category><![CDATA[Azi in Alexandria]]></category>
-            <category><![CDATA[Horoscop]]></category>
-            <pubDate>Wed, 09 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://images.unsplash.com/photo-1614089254151-676cc373b01e" length="0" type="image/jpeg"/>
         </item>
     </channel>
 </rss>
