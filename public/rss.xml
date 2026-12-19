@@ -9,9 +9,20 @@
             <link>https://eteleorman.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Fri, 18 Dec 2026 10:44:48 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 10:49:36 GMT</lastBuildDate>
         <atom:link href="https://eteleorman.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[CautiMasina.ro separă publicația auto de aplicația de căutare]]></title>
+            <description><![CDATA[Știrile, testele și ghidurile rămân pe CautiMasina.ro. Cercetarea personalizată a ofertelor auto este disponibilă în aplicația separată.]]></description>
+            <link>https://eteleorman.ro/post/cautimasina-publicatie-auto-aplicatie-cautare-ai-2026</link>
+            <guid isPermaLink="true">https://eteleorman.ro/post/cautimasina-publicatie-auto-aplicatie-cautare-ai-2026</guid>
+            <category><![CDATA[CautiMasina]]></category>
+            <category><![CDATA[știri auto]]></category>
+            <category><![CDATA[ghiduri auto]]></category>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/cautimasina-publicatie-auto-aplicatie-cautare-ai-2026.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[Evenimente culturale de neratat în Alexandria pe 18 decembrie 2026]]></title>
             <description><![CDATA[Pe 18 decembrie 2026, Alexandria va fi gazda unor evenimente culturale variate, de la concerte la expoziții, oferind comunității locale ocazia de a se implica și de a se bucura de diversitatea artistică.]]></description>
@@ -22,15 +33,15 @@
             <enclosure url="https://cdn.britannica.com/51/152151-050-D8DA391F/St-Haralambos-Cathedral-Turnu-Magurele-Romania.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[Incident într-un spațiu comercial din Trivalea-Moșteni: două persoane ar fi fost agresate]]></title>
-            <description><![CDATA[Polițiștii au reținut doi bărbați și au emis ordine provizorii de protecție. Cercetările sunt supravegheate de Parchetul Videle.]]></description>
-            <link>https://eteleorman.ro/post/trivalea-mosteni-incident-spatiu-comercial-doi-barbati-retinuti-2026</link>
-            <guid isPermaLink="true">https://eteleorman.ro/post/trivalea-mosteni-incident-spatiu-comercial-doi-barbati-retinuti-2026</guid>
-            <category><![CDATA[Trivalea-Moșteni]]></category>
-            <category><![CDATA[Ancheta penală]]></category>
-            <category><![CDATA[Protecție]]></category>
+            <title><![CDATA[Patru percheziții în Teleorman: poliția a indisponibilizat circa 400 kg de pirotehnice]]></title>
+            <description><![CDATA[Operațiunea din 17 decembrie a vizat presupuse activități fără drept cu articole pirotehnice. Doi suspecți au fost reținuți, iar ancheta continuă.]]></description>
+            <link>https://eteleorman.ro/post/teleorman-pirotehnice-400kg-2026</link>
+            <guid isPermaLink="true">https://eteleorman.ro/post/teleorman-pirotehnice-400kg-2026</guid>
+            <category><![CDATA[Teleorman]]></category>
+            <category><![CDATA[Roșiori de Vede]]></category>
+            <category><![CDATA[siguranță]]></category>
             <pubDate>Thu, 17 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/trivalea-mosteni-incident-spatiu-comercial-doi-barbati-retinuti-2026.webp" length="0" type="image/jpeg"/>
+            <enclosure url="/images/posts/teleorman-pirotehnice-400kg-2026.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Comune din Teleorman, incluse în plata restanțelor pentru lucrările Anghel Saligny]]></title>
@@ -185,15 +196,6 @@
             <guid isPermaLink="true">https://eteleorman.ro/post/evenimentele-zilei-de-12-decembrie-2026-in-teleorman</guid>
             <category><![CDATA[Azi in Alexandria]]></category>
             <pubDate>Fri, 11 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/15/Prefectura_Teleorman.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimente importante din Teleorman pe 11 decembrie 2026]]></title>
-            <description><![CDATA[Pe 11 decembrie 2026, județul Teleorman a fost martorul unor evenimente semnificative, de la intervenții ale ISU și accidente rutiere, până la sprijinul financiar pentru fermieri și inițiative de modernizare a infrastructurii. Detalii despre aceste subiecte relevante pentru comunitate.]]></description>
-            <link>https://eteleorman.ro/post/evenimente-importante-din-teleorman-pe-11-decembrie-2026</link>
-            <guid isPermaLink="true">https://eteleorman.ro/post/evenimente-importante-din-teleorman-pe-11-decembrie-2026</guid>
-            <category><![CDATA[Azi in Alexandria]]></category>
-            <pubDate>Thu, 10 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/15/Prefectura_Teleorman.jpg" length="0" type="image/jpeg"/>
         </item>
     </channel>
