@@ -9,7 +9,7 @@
             <link>https://eteleorman.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 10:49:36 GMT</lastBuildDate>
+        <lastBuildDate>Sat, 19 Dec 2026 11:07:32 GMT</lastBuildDate>
         <atom:link href="https://eteleorman.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
         <item>
@@ -24,6 +24,15 @@
             <enclosure url="/images/posts/cautimasina-publicatie-auto-aplicatie-cautare-ai-2026.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
+            <title><![CDATA[Teleorman analizează intrarea DGASPC în proiectul COPIL]]></title>
+            <description><![CDATA[Inițiativa pentru personalul care protejează interesele copilului se află în documentele ședinței CJ din 18 decembrie.]]></description>
+            <link>https://eteleorman.ro/post/teleorman-dgaspc-proiect-copil-parteneriat-propus</link>
+            <guid isPermaLink="true">https://eteleorman.ro/post/teleorman-dgaspc-proiect-copil-parteneriat-propus</guid>
+            <category><![CDATA[Actualitate]]></category>
+            <pubDate>Fri, 18 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/teleorman-dgaspc-proiect-copil-parteneriat-propus.webp" length="0" type="image/jpeg"/>
+        </item>
+        <item>
             <title><![CDATA[Evenimente culturale de neratat în Alexandria pe 18 decembrie 2026]]></title>
             <description><![CDATA[Pe 18 decembrie 2026, Alexandria va fi gazda unor evenimente culturale variate, de la concerte la expoziții, oferind comunității locale ocazia de a se implica și de a se bucura de diversitatea artistică.]]></description>
             <link>https://eteleorman.ro/post/evenimente-culturale-de-neratat-in-alexandria-pe-18-decembrie-2026</link>
@@ -31,17 +40,6 @@
             <category><![CDATA[Evenimente si cultura]]></category>
             <pubDate>Thu, 17 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://cdn.britannica.com/51/152151-050-D8DA391F/St-Haralambos-Cathedral-Turnu-Magurele-Romania.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Patru percheziții în Teleorman: poliția a indisponibilizat circa 400 kg de pirotehnice]]></title>
-            <description><![CDATA[Operațiunea din 17 decembrie a vizat presupuse activități fără drept cu articole pirotehnice. Doi suspecți au fost reținuți, iar ancheta continuă.]]></description>
-            <link>https://eteleorman.ro/post/teleorman-pirotehnice-400kg-2026</link>
-            <guid isPermaLink="true">https://eteleorman.ro/post/teleorman-pirotehnice-400kg-2026</guid>
-            <category><![CDATA[Teleorman]]></category>
-            <category><![CDATA[Roșiori de Vede]]></category>
-            <category><![CDATA[siguranță]]></category>
-            <pubDate>Thu, 17 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/teleorman-pirotehnice-400kg-2026.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Comune din Teleorman, incluse în plata restanțelor pentru lucrările Anghel Saligny]]></title>
