@@ -1,3 +1,4 @@
+import { isLocalNewsPost } from "../../../lib/homepagePosts";
 import Link from "next/link";
 import { getPostHref } from "../../../lib/postHref";
 import { normalizePartnerFeedItem } from "../../../lib/importedRssImage";
@@ -103,7 +104,7 @@ const WeboratoryNewsHub = ({ localPosts, culturePosts, nationalPosts, sitemaps }
 		return true;
 	});
 	const localCity = sortPostsByDate(
-		dedupedLocal.filter((p) => p.cate === site.localCate || p.isPromo),
+		dedupedLocal.filter((p) => isLocalNewsPost(p, site.localCate) || p.isPromo),
 	);
 	const evenimente = sortPostsByDate(
 		culturePosts.filter((p) => p.cate === "Evenimente si cultura"),
