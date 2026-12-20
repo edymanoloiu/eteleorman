@@ -9,9 +9,18 @@
             <link>https://eteleorman.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sat, 19 Dec 2026 12:10:47 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 20 Dec 2026 09:55:22 GMT</lastBuildDate>
         <atom:link href="https://eteleorman.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
+        <item>
+            <title><![CDATA[Două centre sociale sunt planificate la Scurtu Mare pentru persoane cu dizabilități și copii]]></title>
+            <description><![CDATA[Primăria a lansat proiectul RESPIRO, cu ținta de peste 100 de beneficiari și finalizarea implementării în februarie 2029.]]></description>
+            <link>https://eteleorman.ro/post/scurtu-mare-proiect-respiro-centru-zi-2029</link>
+            <guid isPermaLink="true">https://eteleorman.ro/post/scurtu-mare-proiect-respiro-centru-zi-2029</guid>
+            <category><![CDATA[Azi in Alexandria]]></category>
+            <pubDate>Sat, 19 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/scurtu-mare-proiect-respiro-centru-zi-2029.webp" length="0" type="image/jpeg"/>
+        </item>
         <item>
             <title><![CDATA[CautiMasina.ro separă publicația auto de aplicația de căutare]]></title>
             <description><![CDATA[Știrile, testele și ghidurile rămân pe CautiMasina.ro. Cercetarea personalizată a ofertelor auto este disponibilă în aplicația separată.]]></description>
@@ -24,13 +33,13 @@
             <enclosure url="/images/posts/cautimasina-publicatie-auto-aplicatie-cautare-ai-2026.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[Alexandria: proiect nou pentru parcări gratuite destinate persoanelor cu handicap]]></title>
-            <description><![CDATA[Un proiect al Primăriei Alexandria, publicat pe 18 decembrie, vizează acordarea cu titlu gratuit a unor locuri de parcare conform Legii 448/2006. Decizia finală nu este confirmată de registrul proiectelor.]]></description>
-            <link>https://eteleorman.ro/post/propunere-parcari-accesibile-alexandria-18-decembrie-2026</link>
-            <guid isPermaLink="true">https://eteleorman.ro/post/propunere-parcari-accesibile-alexandria-18-decembrie-2026</guid>
-            <category><![CDATA[Actualitate]]></category>
+            <title><![CDATA[Evenimentele relevante din Teleorman pe 19 decembrie 2026]]></title>
+            <description><![CDATA[Pe 19 decembrie 2026, județul Teleorman a fost afectat de o atenționare de vreme severă și a consemnat o condamnare importantă într-un caz de crimă. Detalii despre starea vremii, economia locală și educație sunt incluse în acest rezumat.]]></description>
+            <link>https://eteleorman.ro/post/evenimentele-relevante-din-teleorman-pe-19-decembrie-2026</link>
+            <guid isPermaLink="true">https://eteleorman.ro/post/evenimentele-relevante-din-teleorman-pe-19-decembrie-2026</guid>
+            <category><![CDATA[Azi in Alexandria]]></category>
             <pubDate>Fri, 18 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/propunere-parcari-accesibile-alexandria-18-decembrie-2026.webp" length="0" type="image/jpeg"/>
+            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/15/Prefectura_Teleorman.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[Evenimente culturale de neratat în Alexandria pe 18 decembrie 2026]]></title>
@@ -183,15 +192,6 @@
             <description><![CDATA[Ieri, 12 decembrie 2026, județul Teleorman a fost scena unor evenimente importante, cu accent pe demografie, măsuri economice și siguranța comunității. În această sinteză, aflăm despre apelurile autorităților și inițiativele locale.]]></description>
             <link>https://eteleorman.ro/post/evenimente-relevante-in-teleorman-12-decembrie-2026</link>
             <guid isPermaLink="true">https://eteleorman.ro/post/evenimente-relevante-in-teleorman-12-decembrie-2026</guid>
-            <category><![CDATA[Azi in Alexandria]]></category>
-            <pubDate>Fri, 11 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/15/Prefectura_Teleorman.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimentele zilei de 12 decembrie 2026 în Teleorman]]></title>
-            <description><![CDATA[Evenimentele principale din județul Teleorman pe 12 decembrie 2026 (Alexandria, Roșiorii de Vede, Videle, Turnu Măgurele și Zimnicea): actualizări importante din domeniile siguranței publice, infrastructurii, educației și al economiei.]]></description>
-            <link>https://eteleorman.ro/post/evenimentele-zilei-de-12-decembrie-2026-in-teleorman</link>
-            <guid isPermaLink="true">https://eteleorman.ro/post/evenimentele-zilei-de-12-decembrie-2026-in-teleorman</guid>
             <category><![CDATA[Azi in Alexandria]]></category>
             <pubDate>Fri, 11 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/15/Prefectura_Teleorman.jpg" length="0" type="image/jpeg"/>
