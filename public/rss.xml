@@ -9,28 +9,45 @@
             <link>https://eteleorman.ro</link>
         </image>
         <generator>RSS for Node</generator>
-        <lastBuildDate>Sun, 20 Dec 2026 09:55:22 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 22 Dec 2026 10:58:35 GMT</lastBuildDate>
         <atom:link href="https://eteleorman.ro/rss.xml" rel="self" type="application/rss+xml"/>
         <language><![CDATA[ro]]></language>
         <item>
-            <title><![CDATA[Terenuri pentru parcări în Alexandria, oferite la licitație: ce termene au cei interesați]]></title>
-            <description><![CDATA[Ofertele pentru terenurile publice din mai multe zone de blocuri se depun până pe 11 ianuarie, ora 16:00. Ședința de licitație va fi pe 14 ianuarie, de la 11:00.]]></description>
-            <link>https://eteleorman.ro/post/parcari-alexandria-terenuri-licitatie-termen-oferte-11-ianuarie</link>
-            <guid isPermaLink="true">https://eteleorman.ro/post/parcari-alexandria-terenuri-licitatie-termen-oferte-11-ianuarie</guid>
-            <category><![CDATA[Alexandria]]></category>
-            <category><![CDATA[Teleorman]]></category>
-            <category><![CDATA[parcări]]></category>
-            <pubDate>Sun, 20 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/parcari-alexandria-terenuri-licitatie-termen-oferte-11-ianuarie.webp" length="0" type="image/jpeg"/>
+            <title><![CDATA[Cinci incendii și trei accidente în bilanțul ISU Teleorman]]></title>
+            <description><![CDATA[În 72 de ore, paramedicii SMURD au avut 54 de cazuri; la accidentele din Beuca, Roșiorii de Vede și Buzescu nu au fost victime.]]></description>
+            <link>https://eteleorman.ro/post/pompieri-teleorman-weekend-cinci-incendii-trei-accidente</link>
+            <guid isPermaLink="true">https://eteleorman.ro/post/pompieri-teleorman-weekend-cinci-incendii-trei-accidente</guid>
+            <category><![CDATA[eteleorman]]></category>
+            <category><![CDATA[teleorman]]></category>
+            <pubDate>Mon, 21 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="/images/posts/pompieri-teleorman-weekend-cinci-incendii-trei-accidente.webp" length="0" type="image/jpeg"/>
         </item>
         <item>
-            <title><![CDATA[Două centre sociale sunt planificate la Scurtu Mare pentru persoane cu dizabilități și copii]]></title>
-            <description><![CDATA[Primăria a lansat proiectul RESPIRO, cu ținta de peste 100 de beneficiari și finalizarea implementării în februarie 2029.]]></description>
-            <link>https://eteleorman.ro/post/scurtu-mare-proiect-respiro-centru-zi-2029</link>
-            <guid isPermaLink="true">https://eteleorman.ro/post/scurtu-mare-proiect-respiro-centru-zi-2029</guid>
+            <title><![CDATA[Evenimente semnificative în județul Teleorman pe 21 decembrie 2026]]></title>
+            <description><![CDATA[Pe 21 decembrie 2026, județul Teleorman a fost scena unor evenimente importante, de la percheziții pentru articole pirotehnice ilegale și incidente rutiere grave, până la inițiative educaționale. Iată un rezumat al principalelor evenimente din zonă.]]></description>
+            <link>https://eteleorman.ro/post/evenimente-semnificative-in-judetul-teleorman-pe-21-decembrie-2026</link>
+            <guid isPermaLink="true">https://eteleorman.ro/post/evenimente-semnificative-in-judetul-teleorman-pe-21-decembrie-2026</guid>
+            <category><![CDATA[Azi in Alexandria]]></category>
+            <pubDate>Sun, 20 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/15/Prefectura_Teleorman.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Evenimentele zilei de 21 decembrie 2026 în Teleorman]]></title>
+            <description><![CDATA[Pe 21 decembrie 2026, județul Teleorman a fost martor la evenimente importante, inclusiv percheziții ce au dus la confiscări de articole pirotehnice și tutun, un accident rutier grav, precum și activități în domeniul educației și sănătății.]]></description>
+            <link>https://eteleorman.ro/post/evenimentele-zilei-de-21-decembrie-2026-in-teleorman</link>
+            <guid isPermaLink="true">https://eteleorman.ro/post/evenimentele-zilei-de-21-decembrie-2026-in-teleorman</guid>
+            <category><![CDATA[Azi in Alexandria]]></category>
+            <pubDate>Sun, 20 Dec 2026 22:00:00 GMT</pubDate>
+            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/15/Prefectura_Teleorman.jpg" length="0" type="image/jpeg"/>
+        </item>
+        <item>
+            <title><![CDATA[Evenimentele din județul Teleorman pe 19 decembrie 2026]]></title>
+            <description><![CDATA[Pe 19 decembrie 2026, județul Teleorman a fost martorul unor incidente majore, inclusiv percheziții pentru articole pirotehnice ilegale, un accident rutier grav și un spectacol de colinde în Alexandria. Detalii despre aceste evenimente importante.]]></description>
+            <link>https://eteleorman.ro/post/evenimentele-din-judetul-teleorman-pe-19-decembrie-2026</link>
+            <guid isPermaLink="true">https://eteleorman.ro/post/evenimentele-din-judetul-teleorman-pe-19-decembrie-2026</guid>
             <category><![CDATA[Azi in Alexandria]]></category>
             <pubDate>Sat, 19 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="/images/posts/scurtu-mare-proiect-respiro-centru-zi-2029.webp" length="0" type="image/jpeg"/>
+            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/15/Prefectura_Teleorman.jpg" length="0" type="image/jpeg"/>
         </item>
         <item>
             <title><![CDATA[CautiMasina.ro separă publicația auto de aplicația de căutare]]></title>
@@ -180,24 +197,5 @@
             <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
             <enclosure url="https://cdn.britannica.com/51/152151-050-D8DA391F/St-Haralambos-Cathedral-Turnu-Magurele-Romania.jpg" length="0" type="image/jpeg"/>
         </item>
-        <item>
-            <title><![CDATA[Evenimente relevante din județul Teleorman pe 13 decembrie 2026]]></title>
-            <description><![CDATA[Pe 13 decembrie 2026, județul Teleorman a fost scena unor evenimente variate, de la incendii și accidente, la oferte de muncă și activități educaționale. Detalii despre incidentul din Călugăru și planurile de dezvoltare locală sunt incluse în acest rezumat.]]></description>
-            <link>https://eteleorman.ro/post/evenimente-relevante-din-judetul-teleorman-pe-13-decembrie-2026</link>
-            <guid isPermaLink="true">https://eteleorman.ro/post/evenimente-relevante-din-judetul-teleorman-pe-13-decembrie-2026</guid>
-            <category><![CDATA[Azi in Alexandria]]></category>
-            <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/15/Prefectura_Teleorman.jpg" length="0" type="image/jpeg"/>
-        </item>
-        <item>
-            <title><![CDATA[Evenimentele din județul Teleorman pe 13 decembrie 2026]]></title>
-            <description><![CDATA[Pe 13 decembrie 2026, județul Teleorman a fost martorul unor evenimente importante, de la incendiile recente și accidente rutiere, până la oportunitățile de muncă și evenimentele culturale. Iată un rezumat al celor mai relevante informații.]]></description>
-            <link>https://eteleorman.ro/post/evenimentele-din-judetul-teleorman-pe-13-decembrie-2026</link>
-            <guid isPermaLink="true">https://eteleorman.ro/post/evenimentele-din-judetul-teleorman-pe-13-decembrie-2026</guid>
-            <category><![CDATA[Azi in Alexandria]]></category>
-            <pubDate>Sat, 12 Dec 2026 22:00:00 GMT</pubDate>
-            <enclosure url="https://upload.wikimedia.org/wikipedia/commons/1/15/Prefectura_Teleorman.jpg" length="0" type="image/jpeg"/>
-        </item>
-
     </channel>
 </rss>
